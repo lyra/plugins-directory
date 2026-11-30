@@ -77,15 +77,20 @@
         {
             "cms_version": "v 1.5",
             "deprecated": true,
+            "panelType": "module_two_module_warning",
             "packages": [
                 {
                     "type": "single",
+                    "cardText": "module_single",
+                    "channel": "redirect",
                     "plugin_version": "v1.2a",
                     "plugin_uri": "https://github.com/lyra/plugin-opencart/releases/download/v1.2a/PayZen_OpenCart_1.5.5.1_v1.2a.zip",
                     "doc_uri": "https://payzen.io/files/module/doc/fr-FR/Integration_PayZen_OpenCart_1.5.5.1_v1.2a.pdf"
                 },
                 {
                     "type": "multi",
+                    "cardText": "module_multiple",
+                    "channel": "redirect",
                     "plugin_version": "v1.1a",
                     "plugin_uri": "https://payzen.io/files/module/fr-FR/PayZen_OpenCart_multi_1.5.5.1_v1.1a.zip",
                     "doc_uri": "https://payzen.io/files/module/doc/fr-FR/Integration_PayZen_OpenCart_multi_1.5.5.1_v1.1a.pdf"

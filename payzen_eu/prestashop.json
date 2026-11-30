@@ -77,7 +77,7 @@
                 {
                     "plugin_version": "v1.2.7",
                     "type": "multi",
-                    "cardText": "module_multi",
+                    "cardText": "module_multiple",
                     "channel": "redirect",
                     "plugin_uri": "https://payzen.io/files/module/eu/PayZen_PrestaShop_multi_1.4_v1.2.7.zip",
                     "doc_uri": {
@@ -98,6 +98,7 @@
                 {
                     "plugin_version": "v2.9a",
                     "type": "single",
+                    "cardText": "module_single",
                     "channel": "redirect",
                     "plugin_uri": "https://payzen.io/files/module/fr-FR/PayZen_Prestashop_1.2.4.0_v2.9a.zip",
                     "doc_uri": {
@@ -107,6 +108,7 @@
                 {
                     "plugin_version": "v1.6a",
                     "type": "multi",
+                    "cardText": "module_multiple",
                     "channel": "redirect",
                     "plugin_uri": "https://payzen.io/files/module/fr-FR/PayZen_Prestashop_multi_1.2.4.0_v1.6a.zip",
                     "doc_uri": {

@@ -16,7 +16,7 @@
                 "description": {
                     "default": "&#9658; This plugin is an add-on required to ensure compatibility between the payment plugin and Hyva Checkout."
                 }
-            }
+            },
             {
                 "plugin_version": "v2.16.2",
                 "title": "Magento",

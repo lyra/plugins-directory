@@ -17,29 +17,21 @@
                 "description": {
                     "default": "&#9658; This plugin is an add-on required to ensure compatibility between the payment plugin and Hyva Checkout."
                 }
-            }
-        ]
-    },
-    "archives": [
-        {
-            "cms_version": "v 2.x",
-            "packages": [
-                {
-                    "plugin_version": "v2.16.2",
-                    "type": "full",
-                    "channel": "redirect",
-                    "cardText": "module_magento",
-                    "plugin_uri": "https://github.com/lyra/plugin-magento/releases/download/v2.16.2/Lyra_Magento_2.x_v2.16.2.zip",
-                    "online_doc_uri": {
-                        "fr-FR": "https://docs.lyra.com/fr/collect/plugins/magento2/sitemap.html",
-                        "en-EN": "https://docs.lyra.com/en/collect/plugins/magento2/sitemap.html",
-                        "es-ES": "https://docs.lyra.com/es-ES/collect/plugins/magento2/sitemap.html"
+            },
+            {
+                "plugin_version": "v2.16.2",
+                "type": "full",
+                "channel": "redirect",
+                "cardText": "module_magento",
+                "plugin_uri": "https://github.com/lyra/plugin-magento/releases/download/v2.16.2/Lyra_Magento_2.x_v2.16.2.zip",
+                "online_doc_uri": {
+                    "fr-FR": "https://docs.lyra.com/fr/collect/plugins/magento2/sitemap.html",
+                    "en-EN": "https://docs.lyra.com/en/collect/plugins/magento2/sitemap.html",
+                    "es-ES": "https://docs.lyra.com/es-ES/collect/plugins/magento2/sitemap.html"
                     },
-                    "description": {
-                        "default": "&#9658; Requires PHP 7.1 or higher"
+                "description": {
+                    "default": "&#9658; Requires PHP 7.1 or higher"
                     }
                 }
-            ]
-        }
-    ]
-}
+        ]
+    }

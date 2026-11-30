@@ -38,16 +38,21 @@
         {
             "cms_version": "v 1.1",
             "deprecated": true,
+            "panelType": "module_two_module_warning",
             "packages": [
                 {
                     "type": "single",
                     "plugin_version": "v2.7",
+                    "cardText": "module_single",
+                    "channel": "redirect",
                     "plugin_uri": "https://payzen.io/files/module/fr-FR/PayZen_VirtueMart_1.1.4_v2.7.zip",
                     "doc_uri": "https://payzen.io/files/module/doc/fr-FR/Integration_PayZen_VirtueMart_1.1.4_v2.7.pdf"
                 },
                 {
                     "type": "multi",
                     "plugin_version": "v1.2",
+                    "cardText": "module_multiple",
+                    "channel": "redirect",
                     "plugin_uri": "https://payzen.io/files/module/fr-FR/PayZen_VirtueMart_multi_1.1.4_v1.2.zip",
                     "doc_uri": "https://payzen.io/files/module/doc/fr-FR/Integration_PayZen_VirtueMart_multi_1.1.4_v1.2.pdf"
                 }

@@ -21,7 +21,7 @@
             },
             {
                 "plugin_version": "v2.16.2",
-                "title": "Magento"
+                "title": "Magento",
                 "type": "full",
                 "channel": "redirect",
                 "cardText": "module_magento",

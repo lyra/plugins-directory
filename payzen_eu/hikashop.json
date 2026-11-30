@@ -21,15 +21,20 @@
         {
             "cms_version": "v 1.x",
             "deprecated": true,
+            "panelType": "module_two_module_warning",
             "packages": [
                 {
                     "type": "single",
+                    "cardText": "module_single",
+                    "channel": "redirect",
                     "plugin_version": "v1.0d",
                     "plugin_uri": "https://github.com/lyra/plugin-hikashop/releases/download/v1.0d/PayZen_hikashop_1.4.7_v1.0d.zip",
                     "doc_uri": "https://payzen.io/files/module/doc/fr-FR/Integration_PayZen_hikashop_1.4.7_v1.0d.pdf"
                 },
                 {
                     "type": "multi",
+                    "cardText": "module_multiple",
+                    "channel": "redirect",
                     "plugin_version": "v1.0c",
                     "plugin_uri": "https://payzen.io/files/module/fr-FR/PayZen_hikashop_multi_1.4.7_v1.0c.zip",
                     "doc_uri": "https://payzen.io/files/module/doc/fr-FR/Integration_PayZen_HikaShop_multi_1.4.7_v1.0c.pdf"

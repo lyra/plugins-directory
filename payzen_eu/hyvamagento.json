@@ -7,7 +7,7 @@
                 "plugin_version": "v1.1.2",
                 "title": "Hyva Checkout",
                 "type": "full",
-                "channel": "redirect",
+                "channel": "embedded",
                 "cardText": "module_hyva",
                 "plugin_uri": "https://github.com/lyra/plugin-magento-hyva/releases/download/v1.1.2/PayZen_Magento_Hyva_2.x_v1.1.2.zip",
                 "online_doc_uri": {

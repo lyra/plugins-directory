@@ -19,10 +19,13 @@
         {
             "cms_version": "v 2.2.x",
             "deprecated": true,
+            "panelType": "module_two_module_warning",
             "packages": [
                 {
                     "plugin_version": "v2.7a",
                     "type": "single",
+                    "cardText": "module_single",
+                    "channel": "redirect",
                     "plugin_uri": "https://paiement.systempay.fr/doc/files/module/Systempay_osCommerce_2.2ms2_v2.7a.zip",
                     "doc_uri": {
                         "fr-FR": "https://paiement.systempay.fr/doc/files/module/doc/Integration_Systempay_osCommerce_2.2ms2_v2.7a.pdf"
@@ -31,6 +34,8 @@
                 {
                     "plugin_version": "v1.5a",
                     "type": "multi",
+                    "cardText": "module_multiple",
+                    "channel": "redirect",
                     "plugin_uri": "https://paiement.systempay.fr/doc/files/module/Systempay_osCommerce_multi_2.2ms2_v1.5a.zip",
                     "doc_uri": {
                         "fr-FR": "https://paiement.systempay.fr/doc/files/module/doc/Integration_Systempay_osCommerce_multi_2.2ms2_v1.5a.pdf"

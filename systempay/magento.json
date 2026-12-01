@@ -55,10 +55,13 @@
         {
             "cms_version": "v 1.3",
             "deprecated": true,
+            "panelType": "module_two_module_warning",
             "packages": [
                 {
                     "plugin_version": "v2.13b",
                     "type": "single",
+                    "cardText": "module_single",
+                    "channel": "redirect",
                     "plugin_uri": "https://paiement.systempay.fr/doc/files/module/Systempay_Magento_1.3.2.2_v2.13b.zip",
                     "doc_uri": {
                         "fr-FR": "https://paiement.systempay.fr/doc/files/module/doc/Integration_Systempay_Magento_1.3.2.2_v2.13b.pdf"
@@ -67,6 +70,8 @@
                 {
                     "plugin_version": "v1.4a",
                     "type": "multi",
+                    "cardText": "module_multiple",
+                    "channel": "redirect",
                     "plugin_uri": "https://paiement.systempay.fr/doc/files/module/Systempay_Magento_multi_1.3.2.2_v1.4a.zip",
                     "doc_uri": {
                         "fr-FR": "https://paiement.systempay.fr/doc/files/module/doc/Integration_Systempay_Magento_multi_1.3.2.2_v1.4a.pdf"

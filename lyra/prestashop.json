@@ -58,10 +58,12 @@
         {
             "cms_version": "v 1.4",
             "deprecated": true,
+            "panelType": "module_two_module_warning",
             "packages": [
                 {
                     "plugin_version": "v1.4.7",
                     "type": "single",
+                    "cardText": "module_single",
                     "channel": "redirect",
                     "plugin_uri": "https://github.com/lyra/plugin-prestashop/releases/download/v1.4.7/Lyra_PrestaShop_1.4_v1.4.7.zip",
                     "doc_uri": {
@@ -75,6 +77,7 @@
                 {
                     "plugin_version": "v1.2.7",
                     "type": "multi",
+                    "cardText": "module_multiple",
                     "channel": "redirect",
                     "plugin_uri": "https://docs.lyra.com/files/module/Lyra_PrestaShop_multi_1.4_v1.2.7.zip",
                     "doc_uri": {

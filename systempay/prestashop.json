@@ -55,10 +55,13 @@
         {
             "cms_version": "v 1.4",
             "deprecated": true,
+            "panelType": "module_two_module_warning",
             "packages": [
                 {
                     "plugin_version": "v1.4.7",
                     "type": "single",
+                    "cardText": "module_single",
+                    "channel": "redirect",
                     "plugin_uri": "https://github.com/lyra/plugin-prestashop/releases/download/v1.4.7/Systempay_Prestashop_1.4_v1.4.7.zip",
                     "doc_uri": {
                         "fr-FR": "https://paiement.systempay.fr/doc/files/module/doc/Systempay_PrestaShop_1.4_v1.4.7_fr.pdf"
@@ -70,6 +73,8 @@
                 {
                     "plugin_version": "v1.2.7",
                     "type": "multi",
+                    "cardText": "module_multiple",
+                    "channel": "redirect",
                     "plugin_uri": "https://paiement.systempay.fr/doc/files/module/Systempay_PrestaShop_multi_1.4_v1.2.7.zip",
                     "doc_uri": {
                         "fr-FR": "https://paiement.systempay.fr/doc/files/module/doc/Systempay_PrestaShop_multi_1.4_v1.2.7_fr.pdf"

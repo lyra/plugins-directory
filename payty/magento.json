@@ -3,6 +3,18 @@
         "cms_version": "v 2.x",
         "packages": [
             {
+                "plugin_version": "v1.0.1",
+                "type": "single-embedded",
+                "channel": "embedded",
+                "plugin_uri": "https://github.com/lyra/plugin-magento-embedded/releases/download/v1.0.1/Payty_Magento_Embedded_2.x_v1.0.1.zip",
+                "online_doc_uri": {
+                    "es-PE": "https://secure.payty.com/doc/es-CO/plugins/magento2_embedded/sitemap.html"
+                },
+                "description": {
+                    "default": "&#9658; Requires PHP 8.0 or higher"
+                }
+            },
+            {
                 "plugin_version": "v2.16.2",
                 "type": "single",
                 "plugin_uri": "https://github.com/lyra/plugin-magento/releases/download/v2.16.2/Payty_Magento_2.x_v2.16.2.zip",

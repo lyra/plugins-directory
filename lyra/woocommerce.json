@@ -37,7 +37,7 @@
     },
     "archives": [
         {
-            "cms_version": "v 2.x - 10.x",
+            "cms_version": "v 2.x - 9.x",
             "packages": [
                 {
                     "plugin_version": "v1.19.0",

@@ -19,10 +19,10 @@
                 ]
             },
             {
-                "plugin_version": "v2.16.2",
+                "plugin_version": "v2.16.3",
                 "type": "full",
                 "channel": "embedded-redirect",
-                "plugin_uri": "https://github.com/lyra/plugin-magento/releases/download/v2.16.2/Systempay_Magento_2.x_v2.16.2.zip",
+                "plugin_uri": "https://github.com/lyra/plugin-magento/releases/download/v2.16.3/Systempay_Magento_2.x_v2.16.3.zip",
                 "online_doc_uri": {
                     "fr-FR": "https://paiement.systempay.fr/doc/fr-FR/plugins/magento2/sitemap.html",
                     "en-EN": "https://paiement.systempay.fr/doc/en-EN/plugins/magento2/sitemap.html"

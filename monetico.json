@@ -19,6 +19,12 @@
         "category": "top"
     },
     {
+        "title": "Magento",
+        "slug": "hyvamagento",
+        "logo": "hyva.png",
+        "category": "top"
+    },
+    {
         "title": "Drupal Commerce",
         "logo": "drupalcommerce.png",
         "slug": "drupalcommerce",

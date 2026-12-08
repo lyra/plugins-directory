@@ -4,7 +4,7 @@
         "panelType": "module_hyva_module_warning",
         "packages": [
             {
-                "plugin_version": "v1.1.3",
+                "plugin_version": "v1.0.0",
                 "title": "Hyva Checkout",
                 "type": "single-embedded",
                 "channel": "embedded",
@@ -31,7 +31,7 @@
             }
         ]
     },
-    "archive": [
+    "archives": [
         {
             "cms_version": "v 2.x Hyva Checkout",
             "panelType": "module_hyva_module_warning",

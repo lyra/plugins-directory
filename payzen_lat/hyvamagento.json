@@ -6,31 +6,65 @@
             {
                 "plugin_version": "v1.1.3",
                 "title": "Hyva Checkout",
-                "type": "full",
+                "type": "single-embedded",
                 "channel": "embedded",
                 "cardText": "module_hyva",
-                "plugin_uri": "https://github.com/lyra/plugin-magento-hyva/releases/download/v1.1.3/PayZen_LAT_Magento_Hyva_2.x_v1.1.3.zip",
+                "plugin_uri": "https://github.com/lyra/plugin-magento-embedded-hyva/releases/download/v1.0.0/PayZen_LAT_Magento_Embedded_Hyva_2.x_v1.0.0.zip",
                 "online_doc_uri": {
-                    "lat": "https://payzen.io/lat/plugins/hyva/sitemap.html"
+                    "lat": "https://payzen.io/lat/plugins/hyva_embedded/sitemap.html"
                 },
                 "description": {
                     "default": "&#9658; This plugin is an add-on required to ensure compatibility between the payment plugin and Hyva Checkout."
                 }
             },
             {
-                "plugin_version": "v2.16.3",
-                "title": "Magento",
-                "type": "full",
-                "channel": "redirect",
-                "cardText": "module_magento",
-                "plugin_uri": "https://github.com/lyra/plugin-magento/releases/download/v2.16.3/PayZen_LAT_Magento_2.x_v2.16.3.zip",
+                "plugin_version": "v1.0.1",
+                "type": "single-embedded",
+                "channel": "embedded",
+                "plugin_uri": "https://github.com/lyra/plugin-magento-embedded/releases/download/v1.0.1/PayZen_LAT_Magento_Embedded_2.x_v1.0.1.zip",
                 "online_doc_uri": {
-                    "lat": "https://payzen.io/lat/plugins/magento2/sitemap.html"
+                    "lat": "https://payzen.io/lat/plugins/magento2_embedded/sitemap.html"
                 },
                 "description": {
-                    "default": "&#9658; Requires PHP 7.1 or higher<br>"
+                    "default": "&#9658; Requires PHP 8.0 or higher"
                 }
             }
         ]
-    }
+    },
+    "archive": [
+        {
+            "cms_version": "v 2.x Hyva Checkout",
+            "panelType": "module_hyva_module_warning",
+            "packages": [
+                {
+                    "plugin_version": "v1.1.3",
+                    "title": "Hyva Checkout",
+                    "type": "full",
+                    "channel": "embedded",
+                    "cardText": "module_hyva",
+                    "plugin_uri": "https://github.com/lyra/plugin-magento-hyva/releases/download/v1.1.3/PayZen_LAT_Magento_Hyva_2.x_v1.1.3.zip",
+                    "online_doc_uri": {
+                        "lat": "https://payzen.io/lat/plugins/hyva/sitemap.html"
+                    },
+                    "description": {
+                        "default": "&#9658; This plugin is an add-on required to ensure compatibility between the payment plugin and Hyva Checkout."
+                    }
+                },
+                {
+                    "plugin_version": "v2.16.3",
+                    "title": "Magento",
+                    "type": "full",
+                    "channel": "redirect",
+                    "cardText": "module_magento",
+                    "plugin_uri": "https://github.com/lyra/plugin-magento/releases/download/v2.16.3/PayZen_LAT_Magento_2.x_v2.16.3.zip",
+                    "online_doc_uri": {
+                        "lat": "https://payzen.io/lat/plugins/magento2/sitemap.html"
+                    },
+                    "description": {
+                        "default": "&#9658; Requires PHP 7.1 or higher<br>"
+                    }
+                }
+            ]
+        }
+    ]
 }

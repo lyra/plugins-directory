@@ -31,7 +31,10 @@
                 },
                 "description": {
                     "default": "&#9658; Requires PHP 8.0 or higher"
-                }
+                },
+                "unsupported_payment_methods": [
+                    { "code": "sepa_direct_debit" }
+                ]
             }
         ]
     },

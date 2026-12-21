@@ -15,9 +15,9 @@
                 }
             },
             {
-                "plugin_version": "v1.25.1",
+                "plugin_version": "v1.25.2",
                 "type": "single",
-                "plugin_uri": "https://github.com/lyra/plugin-prestashop/releases/download/v1.25.1/Mi_Cuenta_Web_PrestaShop_1.5-9.x_v1.25.1.zip",
+                "plugin_uri": "https://github.com/lyra/plugin-prestashop/releases/download/v1.25.2/Mi_Cuenta_Web_PrestaShop_1.5-9.x_v1.25.2.zip",
                 "online_doc_uri": {
                     "es-PE": "https://secure.micuentaweb.pe/doc/es-PE/plugins/prestashop/sitemap.html"
                 },
@@ -32,9 +32,9 @@
             "cms_version": "v 1.5.x - 1.6.x",
             "packages": [
                 {
-                    "plugin_version": "v1.25.1",
+                    "plugin_version": "v1.25.2",
                     "type": "single",
-                    "plugin_uri": "https://github.com/lyra/plugin-prestashop/releases/download/v1.25.1/Mi_Cuenta_Web_PrestaShop_1.5-9.x_v1.25.1.zip",
+                    "plugin_uri": "https://github.com/lyra/plugin-prestashop/releases/download/v1.25.2/Mi_Cuenta_Web_PrestaShop_1.5-9.x_v1.25.2.zip",
                     "online_doc_uri": {
                         "es-PE": "https://secure.micuentaweb.pe/doc/es-PE/plugins/prestashop/sitemap.html"
                     },
